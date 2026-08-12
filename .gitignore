@@ -1,0 +1,5 @@
+# Release repository: only release assets are expected
+*
+!.gitignore
+!README.md
+!LICENSE
